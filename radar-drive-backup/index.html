@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Radar Drive Backup</title></head>
+<body>
+<h1>Radar Drive Backup</h1>
+<p>Radar Drive Backup is a private, single-user backup tool. Its owner uses it to keep encrypted backups of files from their own computer in their own Google Drive, and to restore those files when needed.</p>
+<h2>What it does</h2>
+<ul>
+<li>Encrypts the owner's files on the owner's computer, then uploads the encrypted backup to the owner's Google Drive.</li>
+<li>Reads those backups again to check them and to restore files.</li>
+<li>Uses the open-source tools <a href="https://restic.net/">restic</a> (encryption and backup) and <a href="https://rclone.org/">rclone</a> (connection to Google Drive).</li>
+</ul>
+<h2>Google Drive access</h2>
+<p>It asks only for the restricted <code>drive.file</code> permission. This covers the files and folders that Radar Drive Backup itself creates. It cannot open the owner's other Google Drive files.</p>
+<p>It is not offered to anyone else and has no other users.</p>
+<p><a href="privacy.html">Privacy policy</a></p>
+</body></html>
